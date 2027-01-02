@@ -1,0 +1,86 @@
+{
+    "employee": {
+        "department": {
+            "hr": "hr",
+            "human resources": "hr",
+            "h.r.": "hr",
+            "engineering": "engineering",
+            "eng": "engineering",
+            "sales": "sales",
+            "marketing": "marketing",
+            "data": "data"
+        },
+        "remote": {
+            "yes": "yes",
+            "y": "yes",
+            "yeah": "yes",
+            "yep": "yes",
+            "no": "no",
+            "n": "no",
+            "nope": "no",
+            "not at all": "no"
+        },
+        "job_title": {
+            "hr specialist": "hr manager",
+            "sales manager": "sales manager",
+            "software engineer": "software engineer",
+            "hr manager": "hr manager",
+            "data scientist": "data scientist",
+            "ds": "data scientist",
+            "engineering manager": "engineering manager",
+            "data analyst": "data analyst",
+            "senior engineer": "senior engineer",
+            "ml engineer": "ml engineer",
+            "machine learning engineer": "ml engineer",
+            "marketing specialist": "marketing specialist",
+            "marketing manager": "marketing manager",
+            "marketing associate": "marketing associate",
+            "sales executive": "sales executive"
+        }
+    },
+
+    "order": {
+        "category": {
+            "electronics": "electronics",
+            "furniture": "furniture",
+            "clothing": "clothing",
+            "stationery": "stationery"
+        },
+        "status": {
+            "delivered": "delivered",
+            "shipped": "shipped",
+            "cancelled": "cancelled",
+            "canceled": "cancelled",
+            "returned": "returned"
+        },
+        "payment_method": {
+            "upi": "upi",
+            "card": "card",
+            "cash": "cash",
+            "paypal": "paypal"
+        }
+    },
+
+    "student": {
+        "tutoring": {
+            "yes": "yes",
+            "y": "yes",
+            "no": "no",
+            "n": "no"
+        },
+        "result": {
+            "pass": "pass",
+            "passed": "pass",
+            "fail": "fail",
+            "failed": "fail"
+        }
+    },
+
+    "weather": {
+        "condition": {
+            "sunny": "sunny",
+            "rainy": "rainy",
+            "cloudy": "cloudy"
+        }
+    }
+}

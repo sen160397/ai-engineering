@@ -1,0 +1,101 @@
+employee_id,name,age,department,job_title,city,experience_years,salary_usd,rating,remote,join_date
+116,olivia novak,33.0,sales,sales manager,singapore,7,108600.0,2.5,yes,2024-03-04
+135,sophia lopez,32.0,hr,hr manager,london,2,60400.0,3.5,no,2025-08-26
+159,olivia kumar,36.0,engineering,software engineer,singapore,12,112500.0,3.5,yes,2021-05-17
+196,sophia wilson,28.0,engineering,software engineer,london,4,103700.0,4.0,no,2022-04-10
+106,meera brown,33.0,hr,hr manager,bangalore,10,101500.0,3.5,yes,2023-10-29
+107,wei larsen,30.0,engineering,engineering manager,bangalore,6,170800.0,4.0,no,2023-06-20
+141,kofi reddy,24.0,data,data analyst,new york,2,77100.0,2.5,yes,2024-02-29
+148,priya larsen,32.0,data,data analyst,london,2,82200.0,2.5,no,2024-02-15
+191,emma nair,34.0,engineering,software engineer,london,9,108700.0,5.0,yes,2020-05-04
+184,noah khan,30.0,engineering,engineering manager,london,7,181200.0,4.0,yes,2021-03-13
+178,wei mensah,37.0,hr,hr manager,bangalore,12,104000.0,4.0,yes,2019-04-12
+190,olivia lopez,38.0,data,data scientist,new york,10,142500.0,4.5,yes,2022-06-01
+171,rahul smith,24.0,hr,hr manager,bangalore,1,57200.0,3.0,no,2025-11-15
+199,fatima kumar,22.0,hr,hr manager,singapore,0,60000.0,5.0,yes,2026-04-08
+162,liam lopez,35.0,data,data scientist,new york,10,132700.0,4.0,yes,2022-07-23
+110,liam reddy,26.0,engineering,software engineer,toronto,4,97300.0,3.0,no,2025-11-03
+126,rahul silva,27.0,engineering,senior engineer,new york,5,105659.13978494624,5.0,yes,2023-04-18
+166,kofi mensah,38.0,engineering,software engineer,singapore,10,118800.0,3.5,yes,2026-02-02
+158,arjun lopez,23.0,data,data analyst,new york,0,86700.0,5.0,yes,2026-01-11
+194,rahul reddy,33.0,engineering,senior engineer,bangalore,9,154300.0,3.0,yes,2023-04-29
+124,rahul larsen,33.0,engineering,software engineer,new york,6,105659.13978494624,4.5,yes,2025-09-24
+181,mia smith,30.0,hr,hr manager,london,8,102400.0,4.5,yes,2025-10-17
+118,carlos iyer,30.0,engineering,software engineer,singapore,7,109300.0,2.5,no,2022-08-17
+105,vikram iyer,36.0,engineering,software engineer,singapore,8,114500.0,4.0,no,2024-11-17
+179,liam mensah,26.0,data,data analyst,toronto,4,84400.0,5.0,no,2026-05-29
+187,yuki tanaka,45.0,data,ml engineer,bangalore,18,179400.0,3.5,no,2022-11-22
+151,mia khan,34.0,marketing,marketing manager,toronto,6,103800.0,3.7857142857142856,yes,2020-07-16
+156,liam iyer,32.0,marketing,marketing associate,new york,5,68700.0,3.5,yes,2022-03-31
+143,ingrid novak,37.0,marketing,marketing manager,london,9,106900.0,4.0,yes,2024-03-09
+113,carlos novak,31.0,sales,sales executive,london,5,66900.0,4.0,yes,2025-07-05
+109,kofi wilson,27.0,data,data analyst,london,5,82900.0,3.7857142857142856,no,2024-03-02
+189,vikram smith,22.0,hr,hr manager,new york,0,54100.0,4.5,yes,2026-05-31
+168,chloe wilson,31.0,engineering,engineering manager,london,6,173600.0,4.0,no,2024-07-01
+185,emma lopez,26.0,hr,hr manager,singapore,1,67500.0,2.5,yes,2025-10-15
+186,vikram novak,23.0,hr,hr manager,singapore,0,53700.0,2.5,yes,2025-12-30
+131,sophia brown,32.0,sales,sales executive,new york,5,105659.13978494624,3.5,no,2022-10-22
+114,fatima larsen,40.0,marketing,marketing manager,bangalore,16,123500.0,4.0,no,2020-06-28
+132,kofi nair,33.0,engineering,engineering manager,london,10,105659.13978494624,3.7857142857142856,no,2020-12-13
+154,chloe brown,23.0,sales,sales executive,london,0,58200.0,5.0,no,2026-03-25
+112,vikram lopez,36.0,engineering,engineering manager,new york,11,179000.0,3.0,no,2021-01-10
+177,sneha mensah,27.0,engineering,senior engineer,london,4,143200.0,2.5,no,2022-01-10
+192,priya iyer,230.0,marketing,marketing associate,bangalore,5,65300.0,5.0,yes,2022-02-11
+133,lucas kumar,32.0,engineering,software engineer,new york,9,104500.0,3.7857142857142856,no,2025-05-19
+146,sophia khan,35.0,engineering,software engineer,new york,9,107600.0,4.0,yes,2022-09-22
+117,meera iyer,26.0,sales,sales executive,new york,1,70200.0,4.0,yes,2025-06-13
+128,lucas chen,38.0,data,data scientist,london,12,144300.0,5.0,no,2019-08-14
+136,fatima reddy,32.0,sales,sales manager,toronto,8,118300.0,5.0,no,2021-11-11
+137,chloe garcia,40.0,engineering,software engineer,bangalore,15,118800.0,3.7857142857142856,yes,2024-05-11
+198,ingrid wilson,37.0,data,data scientist,new york,11,135000.0,4.5,yes,2020-03-20
+169,omar reddy,35.0,marketing,marketing manager,london,8,103600.0,4.5,yes,2021-11-10
+188,elena mensah,37.0,engineering,senior engineer,bangalore,12,154000.0,4.5,no,2018-01-17
+180,arjun reddy,43.0,hr,hr manager,toronto,18,116700.0,3.5,yes,2023-09-12
+174,noah lopez,35.0,engineering,software engineer,singapore,10,119400.0,2.5,yes,2019-03-04
+147,wei kumar,28.0,data,data analyst,new york,3,85400.0,3.5,yes,2025-12-11
+183,kofi kumar,27.0,data,data analyst,toronto,0,73900.0,5.0,yes,2026-03-18
+176,carlos lopez,23.0,hr,hr manager,london,0,60300.0,3.0,no,2026-04-04
+160,lucas silva,28.0,marketing,marketing associate,london,4,66600.0,4.0,yes,2024-12-11
+140,lucas tanaka,32.0,engineering,software engineer,toronto,8,113000.0,4.0,no,2019-05-13
+172,lucas brown,35.0,engineering,software engineer,singapore,13,116800.0,3.5,no,2024-02-24
+153,noah iyer,33.0,marketing,marketing manager,singapore,11,116000.0,3.0,yes,2023-06-16
+119,ananya brown,33.0,hr,hr manager,bangalore,5,74700.0,3.5,no,2025-12-09
+197,lucas smith,39.0,data,data scientist,london,13,141900.0,3.5,yes,2025-07-12
+165,divya patel,31.0,engineering,engineering manager,london,8,186000.0,4.5,no,2019-04-18
+155,sophia iyer,33.0,sales,sales executive,bangalore,5,72600.0,3.5,yes,2024-10-20
+129,fatima wilson,30.0,data,data analyst,london,4,92000.0,3.5,no,2024-12-16
+195,yuki mensah,30.0,sales,sales executive,singapore,5,105659.13978494624,4.5,no,2021-01-18
+150,priya novak,35.0,sales,sales manager,toronto,11,119800.0,2.5,no,2024-09-26
+193,chloe sharma,27.0,sales,sales executive,new york,1,61900.0,4.0,yes,2026-03-28
+138,ingrid patel,32.0,sales,sales executive,bangalore,1,63200.0,4.0,no,2026-03-24
+149,lucas sharma,33.0,engineering,software engineer,toronto,7,112500.0,3.5,no,2025-06-19
+134,arjun mensah,28.0,marketing,marketing associate,toronto,4,105659.13978494624,3.0,yes,2022-12-01
+144,james khan,-5.0,sales,sales executive,singapore,5,66300.0,3.0,no,2022-04-05
+108,ananya smith,39.0,hr,hr manager,bangalore,12,109000.0,4.5,no,2019-06-28
+163,james smith,33.0,engineering,software engineer,bangalore,10,118600.0,4.0,no,2025-01-25
+173,ivan chen,32.0,engineering,senior engineer,new york,11,149600.0,3.5,yes,2023-04-21
+130,vikram patel,28.0,engineering,software engineer,london,5,98000.0,4.0,yes,2022-08-26
+170,karthik lopez,35.0,engineering,software engineer,singapore,7,108300.0,5.0,no,2020-10-19
+152,meera wilson,36.0,engineering,software engineer,singapore,14,124900.0,2.5,yes,2022-05-15
+102,arjun khan,31.0,data,data scientist,new york,4,129300.0,5.0,no,2022-04-25
+161,ivan kumar,25.0,marketing,marketing associate,london,3,56500.0,5.0,no,2024-03-15
+164,arjun tanaka,28.0,data,data analyst,singapore,4,90800.0,2.5,no,2025-12-26
+103,omar chen,34.0,marketing,marketing manager,new york,9,103600.0,3.0,no,2026-02-28
+167,amara lopez,39.0,engineering,senior engineer,london,11,156800.0,4.0,no,2019-07-09
+123,omar khan,25.0,hr,hr manager,london,1,58900.0,3.5,no,2026-05-03
+182,rahul patel,41.0,engineering,senior engineer,singapore,18,160900.0,4.0,no,2022-04-06
+127,divya khan,23.0,sales,sales executive,bangalore,1,63900.0,2.5,yes,2025-08-21
+115,ananya nair,25.0,hr,hr manager,london,1,63400.0,3.5,yes,2025-01-02
+145,ingrid larsen,31.0,sales,sales manager,new york,8,106000.0,3.5,yes,2019-09-13
+121,liam novak,34.0,engineering,software engineer,london,6,107400.0,5.0,no,2021-03-12
+139,rahul lopez,27.0,hr,hr manager,london,1,67900.0,3.5,no,2026-04-17
+200,ivan larsen,36.0,engineering,software engineer,toronto,13,123300.0,3.0,no,2018-11-08
+111,rahul iyer,24.0,marketing,marketing associate,new york,1,66200.0,4.0,no,2025-05-11
+142,ethan reddy,30.0,data,data analyst,singapore,3,87600.0,3.7857142857142856,no,2025-10-26
+175,noah patel,44.0,engineering,senior engineer,singapore,18,160400.0,3.7857142857142856,no,2021-02-08
+120,divya sharma,27.0,sales,sales executive,singapore,5,70500.0,3.7857142857142856,yes,2024-07-20
+122,ananya tanaka,32.0,engineering,senior engineer,bangalore,4,142600.0,3.5,no,2026-05-02
+101,ethan garcia,39.0,engineering,software engineer,singapore,11,108800.0,3.0,no,2019-11-29
+157,omar patel,32.0,data,data analyst,london,5,105659.13978494624,4.0,no,2025-11-09
+104,rahul mensah,31.0,engineering,senior engineer,singapore,6,151600.0,5.0,yes,2023-08-21
+125,liam khan,32.0,data,data scientist,london,4,128700.0,3.7857142857142856,yes,2023-12-12
